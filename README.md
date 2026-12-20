@@ -1,8 +1,8 @@
 # 2027 市场营销实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的市场营销方向的实习岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），共 161 个，每天自动更新。
+最近 30 天企业官网新发布的市场营销方向的实习岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），共 154 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_marketing_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,8 +50,8 @@
 
 ## 目录
 
-- [市场营销](#市场营销)（72）
-- [推广/投放](#推广投放)（39）
+- [市场营销](#市场营销)（69）
+- [推广/投放](#推广投放)（35）
 - [公关](#公关)（17）
 - [调研分析](#调研分析)（14）
 - [政府事务](#政府事务)（10）
@@ -130,9 +130,6 @@
 | 泰康 | 人寿-浙江分公司-实习生(J90832) | 杭州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165839.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 中兴通讯 | 210407-项目及重点事务管理团队-MKT经理-商务（实习生）-深圳 | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 | 康希诺生物 | 实习生(J11384) | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166411.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 快手 | 品牌策划实习生-【电商】 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159113.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 太极图形 | 亚太市场营销实习生（B2B 活动与增长方向） | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161147.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
-| 民生人寿保险 | 营销管理类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158818.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80) |
 
 ## 推广/投放
 
@@ -173,10 +170,6 @@
 | 荔枝集团 | 社媒运营实习生 | 广州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169250.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE) |
 | 好未来集团 | AIGC素材编导实习生（投放/达人向） | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163631.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE) |
 | 正浩创新 | 【日常实习】媒介实习生 | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165760.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE) |
-| 好未来集团 | 投放运营实习生 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159085.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE) |
-| 霸王茶姬 | 媒介策略实习生-上海 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161169.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE) |
-| 莉莉丝 | 【28届校招储备】国内AI广告投放实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161040.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE) |
-| 小米 | 媒介策划实习生 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1168836.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%8E%A8%E5%B9%BF%2F%E6%8A%95%E6%94%BE) |
 
 ## 公关
 
