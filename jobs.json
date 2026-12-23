@@ -1,13 +1,584 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1220946,
+      "title": "日常实习—市场营销实习生—网约车平台公司【MJ021090】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/507b62e4-bfe9-4605-9dea-05a45b729ade",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届及以后在校生；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文案",
+        "审美能力",
+        "网感",
+        "互联网广告",
+        "social玩法",
+        "Office、Excel、PPT等办公软件"
+      ],
+      "posted_at": "2026-12-22T09:00:21",
+      "first_seen_at": "2026-12-22T20:44:22.476238",
+      "last_seen_at": "2026-12-22T20:46:18.873974"
+    },
+    {
+      "id": 1221162,
+      "title": "PA实习生(J12380)",
+      "company": "易点天下",
+      "brand": "易点天下",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3y1Zlw1YHZtR3PO9i032a8Mo.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://eclicktech.zhiye.com/intern/detail?jobAdId=e568d65c-81ee-49c8-8d82-46a154887ea5",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "政府事务",
+      "category_l3": "政府关系",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "专业不限，硕士研究生优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 100,
+      "skills": [
+        "文字功底",
+        "逻辑思维能力",
+        "汇报材料、调研报告及各类公文的撰写",
+        "英语六级及以上",
+        "英语听说读写能力",
+        "日常英语交流",
+        "英文资料的搜集与整理"
+      ],
+      "posted_at": "2026-12-22T05:53:28",
+      "first_seen_at": "2026-12-22T21:05:32.534926",
+      "last_seen_at": "2026-12-22T21:06:19.115435"
+    },
+    {
+      "id": 1221377,
+      "title": "资源企划专员（阿库资源共享课）(J36635)",
+      "company": "新疆统一企业食品有限公司",
+      "brand": "新疆统一企业食品",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oeFek2Ff0zJ28uS9x1mvgJm.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://uni-president.zhiye.com/intern/detail?jobAdId=83561c23-53bc-4812-8505-6666925e0f95",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "新疆",
+          "city": ""
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "人力资源管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，人力资源相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 80,
+      "salary_max": 80,
+      "skills": [
+        "报表处理",
+        "数据分析",
+        "Excel",
+        "Word",
+        "PPT"
+      ],
+      "posted_at": "2026-12-22T02:40:08",
+      "first_seen_at": "2026-12-22T22:10:22.692237",
+      "last_seen_at": "2026-12-22T22:11:26.401239"
+    },
+    {
+      "id": 1220253,
+      "title": "公关实习生-IP衍生品向",
+      "company": "叠纸游戏",
+      "brand": "叠纸游戏",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2TPbfpiVKut1ZbO3l36vqan.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://career.papegames.com/social/position/7722046416453306678/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "公关",
+      "category_l3": "品牌公关",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "社交平台与游戏社区",
+        "网络热点与玩家文化",
+        "Office软件（Word、Excel、PPT等）",
+        "数据整理",
+        "文档撰写",
+        "叠纸游戏IP"
+      ],
+      "posted_at": "2026-12-22T01:16:54.991000",
+      "first_seen_at": "2026-12-22T19:40:54.097054",
+      "last_seen_at": "2026-12-22T19:42:37.139047"
+    },
+    {
+      "id": 1220333,
+      "title": "全球B2B-公关日常实习生",
+      "company": "阿里巴巴",
+      "brand": "阿里巴巴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://campus-talent.alibaba.com/campus/position/199911260002",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "公关",
+      "category_l3": "品牌公关",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "新闻传播学类",
+        "市场营销"
+      ],
+      "graduation_requirement": "本科及以上学历，新闻传播、市场营销、中文等相关专业优先，在校学生优先（27年应届生）。",
+      "major_requirement": "新闻传播、市场营销、中文等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流新媒体平台（小红书、视频号、播客等）的内容生态与运营逻辑",
+        "文字功底",
+        "内容敏感度",
+        "选题构思",
+        "文案撰写",
+        "数据敏感度",
+        "内容数据中发现规律并提出优化建议"
+      ],
+      "posted_at": "2026-12-21T23:16:02",
+      "first_seen_at": "2026-12-22T19:46:44.663165",
+      "last_seen_at": "2026-12-22T19:48:36.299140"
+    },
+    {
+      "id": 1220146,
+      "title": "欧洲市场营销实习生",
+      "company": "太极图形",
+      "brand": "太极图形",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://o9ixctz0o7.jobs.feishu.cn/Meshycampus/position/7722011099147847972/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "海外市场",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科高年级或硕士在读优先",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中英文沟通流利",
+        "AI 工具（如 Claude、ChatGPT）",
+        "协作工具（如飞书）"
+      ],
+      "posted_at": "2026-12-21T22:32:14.356000",
+      "first_seen_at": "2026-12-22T19:29:32.277216",
+      "last_seen_at": "2026-12-22T19:30:27.436598"
+    },
+    {
+      "id": 1221159,
+      "title": "公关策划实习生",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80611",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "公关",
+      "category_l3": "品牌公关",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字能力",
+        "图像及视频剪辑能力",
+        "剪映等工具"
+      ],
+      "posted_at": "2026-12-21T18:38:46",
+      "first_seen_at": "2026-12-22T21:04:24.408932",
+      "last_seen_at": "2026-12-22T21:05:09.022696"
+    },
+    {
+      "id": 1220969,
+      "title": "公关策划实习生",
+      "company": "网易云音乐",
+      "brand": "网易云音乐",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TEHcyPKRD22Ugkx21SrC2d.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80611",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "公关",
+      "category_l3": "品牌公关",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "有相关实习经验者优先考虑",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字能力",
+        "创意和逻辑思维",
+        "图像及视频剪辑能力",
+        "剪映等工具"
+      ],
+      "posted_at": "2026-12-21T18:38:46",
+      "first_seen_at": "2026-12-22T20:48:58.991683",
+      "last_seen_at": "2026-12-22T20:50:38.073159"
+    },
+    {
+      "id": 1220384,
+      "title": "海康机器人-产品市场-实习生-深圳",
+      "company": "海康机器人",
+      "brand": "海康机器人",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/6ab72e7d962981955482c2a0eb4df5787a48a1b10a8e791ff67974106a6683ee.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://talent.hikvision.com/society/position?postId=73C6FD11692EDB4546AFFE61A14E6C9F",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "调研分析",
+      "category_l3": "商业数据分析",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027年毕业，本科及以上学历，计算机、电子、自动化等相关专业；",
+      "major_requirement": "计算机、电子、自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "客户导向能力"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:29:10.391505",
+      "last_seen_at": "2026-12-22T19:55:37.811933"
+    },
+    {
+      "id": 1220383,
+      "title": "机器人-产业发展实习生-杭州",
+      "company": "海康威视",
+      "brand": "海康威视",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://talent.hikvision.com/society/position?postId=DA0B33061F90C35C20BDCECA6C5D0CA6",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "政府事务",
+      "category_l3": "项目申报专员",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "自动化",
+        "机器人工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "电子信息、机械制造、自动化、机器人等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字功底",
+        "组织、沟通能力"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:29:10.391505",
+      "last_seen_at": "2026-12-22T19:55:50.546774"
+    },
     {
       "id": 1219347,
       "title": "景区营销策划助理（实习）(J10150)",
       "company": "广州广之旅悦景目的地旅游发展有限公司",
       "brand": "广州广之旅悦景目的地旅游发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/sErtF2gspHS4eUmD41aIqu4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2tNQUyGY3jt1TQUvQ1x3A1V.png",
       "company_tags": [
         "soe"
       ],
@@ -57,7 +628,7 @@
       ],
       "posted_at": "2026-12-21T09:27:30",
       "first_seen_at": "2026-12-21T21:58:44.666446",
-      "last_seen_at": "2026-12-21T21:59:37.734373"
+      "last_seen_at": "2026-12-22T21:59:40.696543"
     },
     {
       "id": 1219163,
@@ -113,14 +684,14 @@
       ],
       "posted_at": "2026-12-21T06:50:34",
       "first_seen_at": "2026-12-21T21:15:23.050932",
-      "last_seen_at": "2026-12-21T21:16:19.837171"
+      "last_seen_at": "2026-12-22T21:07:29.304457"
     },
     {
       "id": 1219025,
       "title": "内容营销实习生",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -173,14 +744,14 @@
       ],
       "posted_at": "2026-12-21T02:50:02",
       "first_seen_at": "2026-12-21T21:02:23.740994",
-      "last_seen_at": "2026-12-21T21:05:36.909795"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1217429,
       "title": "内容营销实习生",
       "company": "网易云音乐",
       "brand": "网易云音乐",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TEHcyPKRD22Ugkx21SrC2d.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -233,73 +804,14 @@
       ],
       "posted_at": "2026-12-21T02:50:02",
       "first_seen_at": "2026-12-21T19:11:07.831970",
-      "last_seen_at": "2026-12-21T19:12:16.785781"
-    },
-    {
-      "id": 1217675,
-      "title": "【27届储备实习】海外广告创意策划专员（AI Agent方向）",
-      "company": "莉莉丝",
-      "brand": "莉莉丝",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://lilithgames.jobs.feishu.cn/intern/position/7721668221161507091/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "广告",
-      "category_l3": "广告创意策划",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "人工智能",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "【27届储备实习】海外广告创意策划专员（AI Agent方向）\n仅限预计27年3月--27年12月毕业的在校生投递，实习表现优秀者将有机会转正留用。",
-      "major_requirement": "本科及以上学历，计算机、人工智能、软件工程、数字媒体等相关专业优先，有较强的AI技术应用兴趣及实践能力。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI工具深度使用经验",
-        "主流大模型及AI应用工具",
-        "AI工程实践能力"
-      ],
-      "posted_at": "2026-12-21T00:19:27.314000",
-      "first_seen_at": "2026-12-21T19:21:05.535126",
-      "last_seen_at": "2026-12-21T19:22:48.563877"
+      "last_seen_at": "2026-12-22T20:48:58.991683"
     },
     {
       "id": 1217886,
       "title": "市场实习生-韩国",
       "company": "SenseTime",
       "brand": "SenseTime",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YejAT1RjIjLWDU8g1pMHcx.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BdMVe1s4OJ02SOtvXLAEZD.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -341,14 +853,14 @@
       ],
       "posted_at": "2026-12-20T23:32:19.138000",
       "first_seen_at": "2026-12-21T19:29:31.321646",
-      "last_seen_at": "2026-12-21T19:31:03.226851"
+      "last_seen_at": "2026-12-22T19:27:33.211521"
     },
     {
       "id": 1217811,
       "title": "广告投放实习生",
       "company": "荔枝集团",
       "brand": "荔枝集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3H0Zzv3jWrNTrPciTASg2.ico",
       "company_tags": [
         "internet",
         "listed"
@@ -394,7 +906,65 @@
       ],
       "posted_at": "2026-12-20T17:59:09.515000",
       "first_seen_at": "2026-12-21T19:27:07.603190",
-      "last_seen_at": "2026-12-21T19:36:18.061842"
+      "last_seen_at": "2026-12-22T19:25:06.626931"
+    },
+    {
+      "id": 1220365,
+      "title": "Marketing Intern",
+      "company": "Beijing Century Joyo Courier Service Co., Ltd.",
+      "brand": "Beijing Century Joyo Courier Service Co., Ltd.",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3REhoC1rhSY620N21541kH2o.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://www.amazon.jobs/zh/jobs/10634787/marketing-intern",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Bachelor’s degree in Marketing, Digital Marketing, Advertising, Communications, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Digital Marketing software, methodologies, and best practices",
+        "Microsoft Office",
+        "Excel",
+        "Digital Marketing tools",
+        "time management",
+        "communication skills"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:51:02.968609",
+      "last_seen_at": "2026-12-22T19:52:40.395487"
     },
     {
       "id": 1218655,
@@ -450,7 +1020,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:44:42.558386",
-      "last_seen_at": "2026-12-21T20:47:30.023152"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1218651,
@@ -506,14 +1076,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:44:42.558386",
-      "last_seen_at": "2026-12-21T20:47:45.998701"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1218386,
       "title": "渠道生态策略实习生（J108063）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -562,14 +1132,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:14:58.562681",
-      "last_seen_at": "2026-12-21T20:17:19.847581"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     },
     {
       "id": 1218199,
       "title": "Market Access Intern",
       "company": "Roche",
       "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
       "company_tags": [
         "foreign"
       ],
@@ -626,14 +1196,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:53:00.041103",
-      "last_seen_at": "2026-12-21T19:59:41.171525"
+      "last_seen_at": "2026-12-22T20:07:02.375905"
     },
     {
       "id": 1218195,
       "title": "市场部实习生",
       "company": "Roche",
       "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
       "company_tags": [
         "foreign"
       ],
@@ -680,14 +1250,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:53:00.041103",
-      "last_seen_at": "2026-12-21T20:06:15.730491"
+      "last_seen_at": "2026-12-22T20:07:02.375905"
     },
     {
       "id": 1216178,
-      "title": "媒介实习生（27届）",
+      "title": "媒介实习生",
       "company": "知乎",
       "brand": "知乎",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PtGle26mNt033TCIV1XWREO.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/z9YjG3ZOCYO38YwCNqNuSe.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -707,7 +1277,7 @@
       "recruit_type": "intern",
       "category": "市场/公关/广告",
       "subcategory": "推广/投放",
-      "category_l3": "媒介专员",
+      "category_l3": "媒介投放",
       "education_min": "bachelor",
       "years_min": null,
       "years_max": null,
@@ -715,7 +1285,7 @@
         "互联网/软件"
       ],
       "majors": [],
-      "graduation_requirement": "媒介实习生（27届）\n27届，本科及以上学历",
+      "graduation_requirement": "本岗位为转正实习岗位，27 届应届生投递～\n27 届，本科及以上学历",
       "major_requirement": null,
       "major_status": "unknown",
       "overseas_students": null,
@@ -734,7 +1304,7 @@
       ],
       "posted_at": "2026-12-18T09:02:24",
       "first_seen_at": "2026-12-18T20:48:23.353269",
-      "last_seen_at": "2026-12-21T21:28:11.955548"
+      "last_seen_at": "2026-12-22T21:12:17.200017"
     },
     {
       "id": 1215271,
@@ -785,14 +1355,14 @@
       ],
       "posted_at": "2026-12-18T08:59:42",
       "first_seen_at": "2026-12-18T19:15:51.708466",
-      "last_seen_at": "2026-12-21T19:18:59.509536"
+      "last_seen_at": "2026-12-22T19:17:09.499824"
     },
     {
       "id": 1216110,
       "title": "日常实习-商业分析实习生-花小猪打车【MJ021068】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c948f3e8c878fb3505d4327b1b32342641a20015e96ff70437b3921930031ad1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -845,14 +1415,14 @@
       ],
       "posted_at": "2026-12-18T08:50:57",
       "first_seen_at": "2026-12-18T20:42:23.450034",
-      "last_seen_at": "2026-12-21T21:28:30.674488"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1216111,
       "title": "日常实习-市场营销实习生-网约车平台公司-【MJ021067】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c948f3e8c878fb3505d4327b1b32342641a20015e96ff70437b3921930031ad1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -906,14 +1476,14 @@
       ],
       "posted_at": "2026-12-18T08:10:42",
       "first_seen_at": "2026-12-18T20:42:23.450034",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1216309,
       "title": "市场营销实习生（北京）",
       "company": "在线途游（北京）科技有限公司",
       "brand": "途游游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mvOwlwflmg89bFT42JVbv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1CkFep29Zjem2FSIkuWftSk.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -962,7 +1532,7 @@
       ],
       "posted_at": "2026-12-18T07:36:57",
       "first_seen_at": "2026-12-18T20:57:02.244715",
-      "last_seen_at": "2026-12-21T21:09:32.796867"
+      "last_seen_at": "2026-12-22T21:01:43.039693"
     },
     {
       "id": 1215042,
@@ -1014,7 +1584,7 @@
       ],
       "posted_at": "2026-12-18T05:46:21",
       "first_seen_at": "2026-12-18T19:02:51.137700",
-      "last_seen_at": "2026-12-21T19:03:09.745741"
+      "last_seen_at": "2026-12-22T19:03:12.113476"
     },
     {
       "id": 1216303,
@@ -1072,14 +1642,14 @@
       ],
       "posted_at": "2026-12-18T01:33:38",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1215633,
       "title": "海外效果广告投放实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1130,14 +1700,14 @@
       ],
       "posted_at": "2026-12-18T00:38:27",
       "first_seen_at": "2026-12-18T19:37:17.061136",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1216377,
       "title": "达人营销实习生",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1186,7 +1756,7 @@
       ],
       "posted_at": "2026-12-17T21:45:34",
       "first_seen_at": "2026-12-18T21:02:23.998008",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1216147,
@@ -1243,7 +1813,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:47:17.076323",
-      "last_seen_at": "2026-12-21T20:54:24.414170"
+      "last_seen_at": "2026-12-22T20:58:23.961838"
     },
     {
       "id": 1214839,
@@ -1293,14 +1863,14 @@
       "skills": [],
       "posted_at": "2026-12-17T05:07:04",
       "first_seen_at": "2026-12-17T21:17:41.268211",
-      "last_seen_at": "2026-12-21T21:27:11.783086"
+      "last_seen_at": "2026-12-22T21:20:52.759743"
     },
     {
       "id": 1213821,
       "title": "媒介实习生（玩具）",
       "company": "白贝壳",
       "brand": "白贝壳",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/46OcKO2JRAry1QJOtF13DKP.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2EzdUw2FR1V2YlknI2h0Hez.png",
       "company_tags": [
         "unicorn"
       ],
@@ -1348,14 +1918,14 @@
       ],
       "posted_at": "2026-12-17T01:36:51",
       "first_seen_at": "2026-12-17T19:26:26.430173",
-      "last_seen_at": "2026-12-21T19:27:12.019261"
+      "last_seen_at": "2026-12-22T19:55:07.756395"
     },
     {
       "id": 1214016,
       "title": "炉石传说市场营销实习生（传播方向）",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1404,14 +1974,14 @@
       ],
       "posted_at": "2026-12-16T19:51:29",
       "first_seen_at": "2026-12-17T19:41:14.230131",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1213604,
       "title": "ONVO乐道-市场营销活动实习生-惠州",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -1462,7 +2032,7 @@
       ],
       "posted_at": "2026-12-16T18:08:40.943000",
       "first_seen_at": "2026-12-17T19:20:21.832734",
-      "last_seen_at": "2026-12-21T19:23:06.289709"
+      "last_seen_at": "2026-12-22T19:21:11.305789"
     },
     {
       "id": 1214697,
@@ -1526,14 +2096,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:55:06.774437",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1213487,
       "title": "实习生(J13098)",
       "company": "艾力斯",
       "brand": "艾力斯",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/37pJvxxtZ164zKyqt2gj4yS.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/ObxC11rjeMo3BksiS3o7Gws.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -1578,7 +2148,7 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:16:43.701836",
-      "last_seen_at": "2026-12-21T19:13:07.816764"
+      "last_seen_at": "2026-12-22T19:33:25.097598"
     },
     {
       "id": 1211606,
@@ -1636,7 +2206,7 @@
       ],
       "posted_at": "2026-12-16T03:58:22",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-21T20:20:23.648980"
+      "last_seen_at": "2026-12-22T20:28:21.914421"
     },
     {
       "id": 1212416,
@@ -1691,14 +2261,14 @@
       ],
       "posted_at": "2026-12-16T02:56:21",
       "first_seen_at": "2026-12-16T20:49:30.006798",
-      "last_seen_at": "2026-12-21T20:45:30.026928"
+      "last_seen_at": "2026-12-22T20:39:30.752489"
     },
     {
       "id": 1212154,
       "title": "红人营销实习生",
       "company": "希音",
       "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4mYFjz2SZsjp19OI3U1gRcPl.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1743,7 +2313,7 @@
       ],
       "posted_at": "2026-12-16T02:56:17",
       "first_seen_at": "2026-12-16T20:32:47.768417",
-      "last_seen_at": "2026-12-21T20:52:49.375637"
+      "last_seen_at": "2026-12-22T20:39:16.560845"
     },
     {
       "id": 1212000,
@@ -1795,14 +2365,14 @@
       ],
       "posted_at": "2026-12-16T02:56:17",
       "first_seen_at": "2026-12-16T20:16:33.859769",
-      "last_seen_at": "2026-12-21T20:07:01.094210"
+      "last_seen_at": "2026-12-22T20:04:45.438588"
     },
     {
       "id": 1212455,
       "title": "《无限大》媒体公关舆情实习生",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1860,14 +2430,14 @@
       ],
       "posted_at": "2026-12-16T00:11:27",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1212487,
       "title": "广告行业运营实习生（广告投放）",
       "company": "网易云音乐",
       "brand": "网易云音乐",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TEHcyPKRD22Ugkx21SrC2d.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1924,71 +2494,7 @@
       ],
       "posted_at": "2026-12-15T20:09:41",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-21T19:11:07.831970"
-    },
-    {
-      "id": 1212466,
-      "title": "广告行业运营实习生（广告投放）",
-      "company": "网易",
-      "brand": "网易",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://hr.163.com/job-detail.html?id=80541",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "推广/投放",
-      "category_l3": "信息流优化师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "新闻传播学类",
-        "广告学",
-        "统计学",
-        "数据科学",
-        "计算机类",
-        "市场营销"
-      ],
-      "graduation_requirement": "本科及以上在读",
-      "major_requirement": "市场营销、广告学、统计学、数据科学、新闻传播、计算机等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel",
-        "数据透视表",
-        "VLOOKUP",
-        "常用统计函数",
-        "数据敏感度",
-        "逻辑分析能力"
-      ],
-      "posted_at": "2026-12-15T20:09:41",
-      "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T20:48:58.991683"
     },
     {
       "id": 1211288,
@@ -2043,7 +2549,7 @@
       ],
       "posted_at": "2026-12-15T19:24:49.851000",
       "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1208568,
@@ -2094,14 +2600,14 @@
       ],
       "posted_at": "2026-12-15T09:56:57",
       "first_seen_at": "2026-12-15T19:04:50.684116",
-      "last_seen_at": "2026-12-21T19:05:24.613317"
+      "last_seen_at": "2026-12-22T19:06:08.338509"
     },
     {
       "id": 1210291,
       "title": "品牌公关实习生（综合传播方向）",
       "company": "戴盟机器人",
       "brand": "戴盟机器人",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vOxSd2T9WQg1RF4eI46wsk8.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nRQHp1KXFf42KsBrE2rOrW5.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -2153,7 +2659,7 @@
       ],
       "posted_at": "2026-12-15T03:43:12",
       "first_seen_at": "2026-12-15T20:56:23.875414",
-      "last_seen_at": "2026-12-21T20:49:08.194359"
+      "last_seen_at": "2026-12-22T21:03:06.100412"
     },
     {
       "id": 1210696,
@@ -2203,14 +2709,14 @@
       "skills": [],
       "posted_at": "2026-12-15T03:06:20",
       "first_seen_at": "2026-12-15T21:18:21.291588",
-      "last_seen_at": "2026-12-21T21:27:11.783086"
+      "last_seen_at": "2026-12-22T21:20:52.759743"
     },
     {
       "id": 1210162,
       "title": "用户研究分析实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -2265,7 +2771,7 @@
       ],
       "posted_at": "2026-12-15T02:59:02",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1208818,
@@ -2320,14 +2826,14 @@
       ],
       "posted_at": "2026-12-14T22:55:08.579000",
       "first_seen_at": "2026-12-15T19:12:29.820189",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1208234,
       "title": "市场实习生",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -2379,7 +2885,7 @@
       ],
       "posted_at": "2026-12-14T11:30:41",
       "first_seen_at": "2026-12-14T21:36:48.567997",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1207309,
@@ -2433,7 +2939,7 @@
       ],
       "posted_at": "2026-12-14T05:48:01",
       "first_seen_at": "2026-12-14T20:13:20.520158",
-      "last_seen_at": "2026-12-21T20:22:54.997031"
+      "last_seen_at": "2026-12-22T20:36:56.533916"
     },
     {
       "id": 1206975,
@@ -2487,7 +2993,7 @@
       ],
       "posted_at": "2026-12-14T03:48:16",
       "first_seen_at": "2026-12-14T19:34:57.416833",
-      "last_seen_at": "2026-12-21T20:20:23.648980"
+      "last_seen_at": "2026-12-22T20:28:21.914421"
     },
     {
       "id": 1207961,
@@ -2547,7 +3053,7 @@
       ],
       "posted_at": "2026-12-14T02:37:28",
       "first_seen_at": "2026-12-14T21:18:35.712687",
-      "last_seen_at": "2026-12-21T21:30:44.890819"
+      "last_seen_at": "2026-12-22T21:30:44.339723"
     },
     {
       "id": 1207767,
@@ -2599,7 +3105,7 @@
       ],
       "posted_at": "2026-12-13T19:32:59",
       "first_seen_at": "2026-12-14T21:07:12.043518",
-      "last_seen_at": "2026-12-21T20:48:40.174151"
+      "last_seen_at": "2026-12-22T20:48:43.996272"
     },
     {
       "id": 1208254,
@@ -2644,7 +3150,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:12:47.612667",
-      "last_seen_at": "2026-12-21T21:10:24.338895"
+      "last_seen_at": "2026-12-22T20:59:12.830850"
     },
     {
       "id": 1207753,
@@ -2701,14 +3207,14 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:04:59.917358",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1207150,
       "title": "GR实习生",
       "company": "爱芯元智",
       "brand": "爱芯元智",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3N8k1Yd9NesCUq4y1NGs2Y.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/20wTfq1wgugS4aL69b3c84TY.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2755,7 +3261,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:56:51.674477",
-      "last_seen_at": "2026-12-21T19:40:41.678277"
+      "last_seen_at": "2026-12-22T19:57:47.988124"
     },
     {
       "id": 1206076,
@@ -2813,7 +3319,7 @@
       ],
       "posted_at": "2026-12-12T06:42:59",
       "first_seen_at": "2026-12-12T21:50:21.273029",
-      "last_seen_at": "2026-12-21T21:56:23.038933"
+      "last_seen_at": "2026-12-22T21:52:21.635146"
     },
     {
       "id": 1206077,
@@ -2872,14 +3378,14 @@
       ],
       "posted_at": "2026-12-12T06:42:28",
       "first_seen_at": "2026-12-12T21:50:21.273029",
-      "last_seen_at": "2026-12-21T21:56:23.038933"
+      "last_seen_at": "2026-12-22T21:52:21.635146"
     },
     {
       "id": 1205013,
       "title": "日常实习-市场营销实习生-能源事业群【MJ021028】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2929,14 +3435,14 @@
       ],
       "posted_at": "2026-12-11T10:55:11",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1205566,
       "title": "达人营销运营（D111798）",
       "company": "作业帮",
       "brand": "作业帮",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1yU7tz3QAN5m4fu9HR1lkUfd.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gj1FU4umxD84kiLPn4aFU2i.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2984,14 +3490,14 @@
       ],
       "posted_at": "2026-12-11T08:55:36",
       "first_seen_at": "2026-12-11T21:54:57.209657",
-      "last_seen_at": "2026-12-21T20:50:23.562990"
+      "last_seen_at": "2026-12-22T20:44:22.549964"
     },
     {
       "id": 1203510,
       "title": "实习生-公共事务部实习生",
       "company": "阅文集团",
       "brand": "阅文集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jAPA1mgkqH1B1gKr120fyL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BLPgz1GsFXV13p6rv2r8g17.png",
       "company_tags": [
         "listed"
       ],
@@ -3043,7 +3549,7 @@
       ],
       "posted_at": "2026-12-11T07:36:06",
       "first_seen_at": "2026-12-11T10:04:04.215487",
-      "last_seen_at": "2026-12-21T22:33:22.757651"
+      "last_seen_at": "2026-12-22T22:32:47.712559"
     },
     {
       "id": 1204939,
@@ -3092,78 +3598,14 @@
       "skills": [],
       "posted_at": "2026-12-11T06:12:05",
       "first_seen_at": "2026-12-11T20:36:12.183537",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
-    },
-    {
-      "id": 1205027,
-      "title": "日常实习-战略实习生-花小猪【MJ021021】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/07ab3f2b-ea74-47b8-b201-cd16a548df2c",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "调研分析",
-      "category_l3": "商业数据分析",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学",
-        "金融学",
-        "社会学",
-        "心理学",
-        "统计学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士学历优先（经济学、金融学、统计学、心理学、社会学等背景）；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "行业研究的方法和信息收集渠道",
-        "公司估值模型",
-        "行业研究方法论",
-        "独立完成研究报告的案例",
-        "用户研究的方法论",
-        "用户研究经验（定性、定量）"
-      ],
-      "posted_at": "2026-12-11T04:10:34",
-      "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1213920,
       "title": "政府事务实习生",
       "company": "自变量机器人",
       "brand": "自变量机器人",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/E7frj4obmUVVXUfb1r8xVn.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1m1JDy3lMROw2rhOxM4BgIcy.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -3206,14 +3648,14 @@
       "skills": [],
       "posted_at": "2026-12-10T22:14:17.042000",
       "first_seen_at": "2026-12-17T19:33:00.413956",
-      "last_seen_at": "2026-12-21T19:35:58.357158"
+      "last_seen_at": "2026-12-22T19:35:55.167853"
     },
     {
       "id": 1205092,
       "title": "市场洞察助理",
       "company": "超聚变",
       "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -3250,7 +3692,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-21T19:50:57.854493"
+      "last_seen_at": "2026-12-22T20:34:52.418775"
     },
     {
       "id": 1202365,
@@ -3296,14 +3738,14 @@
       ],
       "posted_at": "2026-12-10T10:13:09",
       "first_seen_at": "2026-12-10T20:28:03.810483",
-      "last_seen_at": "2026-12-21T19:55:03.511730"
+      "last_seen_at": "2026-12-22T19:53:06.497952"
     },
     {
       "id": 1203165,
       "title": "创意训练营（寒假实习）-北京",
       "company": "在线途游（北京）科技有限公司",
       "brand": "途游游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mvOwlwflmg89bFT42JVbv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1CkFep29Zjem2FSIkuWftSk.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -3360,7 +3802,7 @@
       ],
       "posted_at": "2026-12-10T09:26:43",
       "first_seen_at": "2026-12-11T05:12:16.208728",
-      "last_seen_at": "2026-12-21T21:09:32.796867"
+      "last_seen_at": "2026-12-22T21:01:43.039693"
     },
     {
       "id": 1203629,
@@ -3415,7 +3857,7 @@
       ],
       "posted_at": "2026-12-10T05:15:10",
       "first_seen_at": "2026-12-11T14:09:58.047531",
-      "last_seen_at": "2026-12-21T20:06:53.838776"
+      "last_seen_at": "2026-12-22T20:22:47.856554"
     },
     {
       "id": 1203275,
@@ -3469,14 +3911,14 @@
       ],
       "posted_at": "2026-12-10T03:02:19",
       "first_seen_at": "2026-12-11T05:31:57.947959",
-      "last_seen_at": "2026-12-21T21:15:23.050932"
+      "last_seen_at": "2026-12-22T21:07:29.304457"
     },
     {
       "id": 1203513,
       "title": "实习生-狐妖小红娘IP内容运营实习生",
       "company": "阅文集团",
       "brand": "阅文集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/jAPA1mgkqH1B1gKr120fyL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3BLPgz1GsFXV13p6rv2r8g17.png",
       "company_tags": [
         "listed"
       ],
@@ -3525,7 +3967,7 @@
       ],
       "posted_at": "2026-12-10T02:25:32",
       "first_seen_at": "2026-12-11T10:04:04.215487",
-      "last_seen_at": "2026-12-21T22:33:22.757651"
+      "last_seen_at": "2026-12-22T22:32:47.712559"
     },
     {
       "id": 1203064,
@@ -3582,14 +4024,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1202560,
       "title": "市场营销业务支持（广州）（实习/见习）",
       "company": "广东南航明珠航空服务有限公司",
       "brand": "广东南航明珠航空服务",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2YwbFR15hySD3cv7HU1itLA1.png",
       "company_tags": [
         "soe",
         "listed"
@@ -3646,7 +4088,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-21T20:36:47.653126"
+      "last_seen_at": "2026-12-22T20:40:22.909112"
     },
     {
       "id": 1199232,
@@ -3693,71 +4135,14 @@
       "skills": [],
       "posted_at": "2026-12-09T07:57:59",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-21T19:28:40.700407"
-    },
-    {
-      "id": 1198742,
-      "title": "CIC Growth Management Team Intern",
-      "company": "艾默生",
-      "brand": "艾默生",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2WMS1Z1WGuOb4ClO4uXE2U.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014809",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "海外市场",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "Current enrollment in, or recent completion of, a program related to marketing, communications, engineering, business, or a related field",
-      "major_requirement": "Current enrollment in, or recent completion of, a program related to marketing, communications, engineering, business, or a related field",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "digital marketing",
-        "digital tools",
-        "content platforms",
-        "basic data or analytics",
-        "written communication skills"
-      ],
-      "posted_at": "2026-12-08T18:30:54",
-      "first_seen_at": "2026-12-09T19:00:58.615128",
-      "last_seen_at": "2026-12-21T19:01:07.462772"
+      "last_seen_at": "2026-12-22T19:26:38.936535"
     },
     {
       "id": 1198172,
       "title": "创意训练营（寒假实习）-广州",
       "company": "在线途游（北京）科技有限公司",
       "brand": "途游游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mvOwlwflmg89bFT42JVbv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1CkFep29Zjem2FSIkuWftSk.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -3814,7 +4199,7 @@
       ],
       "posted_at": "2026-12-08T07:20:43",
       "first_seen_at": "2026-12-08T20:34:44.663867",
-      "last_seen_at": "2026-12-21T21:09:32.796867"
+      "last_seen_at": "2026-12-22T21:01:43.039693"
     },
     {
       "id": 1199890,
@@ -3878,7 +4263,7 @@
       ],
       "posted_at": "2026-12-08T03:21:48",
       "first_seen_at": "2026-12-09T19:59:47.024395",
-      "last_seen_at": "2026-12-21T22:38:56.530950"
+      "last_seen_at": "2026-12-22T22:38:49.585012"
     },
     {
       "id": 1199891,
@@ -3939,14 +4324,14 @@
       ],
       "posted_at": "2026-12-08T03:20:35",
       "first_seen_at": "2026-12-09T19:59:47.024395",
-      "last_seen_at": "2026-12-21T22:38:56.530950"
+      "last_seen_at": "2026-12-22T22:38:49.585012"
     },
     {
       "id": 1197777,
       "title": "实习-连锁业务部运营岗-北京-CLC-到餐-营销场运营组",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -3998,14 +4383,14 @@
       ],
       "posted_at": "2026-12-07T21:52:57",
       "first_seen_at": "2026-12-08T20:19:32.420785",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1197245,
       "title": "实习生(J10695)",
       "company": "雷曼光电",
       "brand": "雷曼光电",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1dHroT27fVuUBLpfdEJF04.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NRn7h35uzH22Y0AuqnUUeU.png",
       "company_tags": [
         "listed"
       ],
@@ -4054,14 +4439,14 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:38:07.671971",
-      "last_seen_at": "2026-12-21T19:38:13.779965"
+      "last_seen_at": "2026-12-22T19:21:08.922067"
     },
     {
       "id": 1195652,
       "title": "市场营销实习生-网约车平台公司-MJ020987",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -4117,7 +4502,7 @@
       ],
       "posted_at": "2026-12-07T10:09:30",
       "first_seen_at": "2026-12-07T20:43:51.541776",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1196734,
@@ -4171,7 +4556,7 @@
       ],
       "posted_at": "2026-12-07T09:36:11",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1194324,
@@ -4235,66 +4620,7 @@
       ],
       "posted_at": "2026-12-07T07:12:05",
       "first_seen_at": "2026-12-07T19:07:36.326559",
-      "last_seen_at": "2026-12-21T19:09:44.976616"
-    },
-    {
-      "id": 1196638,
-      "title": "内容营销实习生（家庭+教育方向创作者运营）(J11414)",
-      "company": "北京翼鸥教育科技有限公司",
-      "brand": "北京翼鸥教育科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NbluF1DfVkK2O51XQ3lgKjV.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://eeo.zhiye.com/intern/detail?jobAdId=671e81f8-1702-48e3-ad90-e382adcb66bb",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "教育学类",
-        "新闻传播学类",
-        "广告学"
-      ],
-      "graduation_requirement": "本科及以上在读",
-      "major_requirement": "新闻/广告/市场/教育/人文社科相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 150,
-      "salary_max": 150,
-      "skills": [
-        "小红书/抖音生态",
-        "拆爆款",
-        "写脚本",
-        "基础图文/剪辑",
-        "AI工具"
-      ],
-      "posted_at": "2026-12-07T04:05:06",
-      "first_seen_at": "2026-12-08T19:15:17.830665",
-      "last_seen_at": "2026-12-21T20:54:53.019835"
+      "last_seen_at": "2026-12-22T19:36:05.031582"
     },
     {
       "id": 1194555,
@@ -4351,14 +4677,14 @@
       ],
       "posted_at": "2026-12-07T02:10:00.893000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1195661,
       "title": "达人BD实习生（抖音）",
       "company": "白贝壳",
       "brand": "白贝壳",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/46OcKO2JRAry1QJOtF13DKP.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2EzdUw2FR1V2YlknI2h0Hez.png",
       "company_tags": [
         "unicorn"
       ],
@@ -4409,14 +4735,14 @@
       ],
       "posted_at": "2026-12-07T01:39:39",
       "first_seen_at": "2026-12-07T20:46:02.329742",
-      "last_seen_at": "2026-12-21T19:27:12.019261"
+      "last_seen_at": "2026-12-22T19:55:07.756395"
     },
     {
       "id": 1194245,
       "title": "渠道营销实习生- Charging",
       "company": "安克创新",
       "brand": "安克创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XZmRc2hJtNi1LpxVZ33W4fX.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4BeHoy4oWUj62mZdzYcIfX2.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -4469,14 +4795,14 @@
       ],
       "posted_at": "2026-12-07T01:25:26.383000",
       "first_seen_at": "2026-12-07T19:01:32.448770",
-      "last_seen_at": "2026-12-21T19:01:54.352276"
+      "last_seen_at": "2026-12-22T19:02:00.158311"
     },
     {
       "id": 1197018,
       "title": "技术品牌传播实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -4523,14 +4849,14 @@
       ],
       "posted_at": "2026-12-06T17:45:33.605000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1195440,
       "title": "内容营销实习生（百度健康）（J107811）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -4579,7 +4905,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:21:58.096502",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     },
     {
       "id": 1192635,
@@ -4636,14 +4962,14 @@
       ],
       "posted_at": "2026-12-04T08:13:50",
       "first_seen_at": "2026-12-04T20:21:56.368967",
-      "last_seen_at": "2026-12-21T20:20:23.648980"
+      "last_seen_at": "2026-12-22T20:28:21.914421"
     },
     {
       "id": 1192101,
       "title": "热体验活动管理与调研分析实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -4693,7 +5019,7 @@
       "skills": [],
       "posted_at": "2026-12-04T06:24:52.730000",
       "first_seen_at": "2026-12-04T19:29:21.535885",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1192000,
@@ -4751,7 +5077,7 @@
       ],
       "posted_at": "2026-12-04T03:15:25",
       "first_seen_at": "2026-12-04T19:20:14.777029",
-      "last_seen_at": "2026-12-21T21:15:23.050932"
+      "last_seen_at": "2026-12-22T21:07:29.304457"
     },
     {
       "id": 1191829,
@@ -4808,14 +5134,14 @@
       ],
       "posted_at": "2026-12-04T00:02:44.086000",
       "first_seen_at": "2026-12-04T19:07:13.533825",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1192085,
       "title": "【28届校招储备】全球创意策略实习生",
       "company": "莉莉丝",
       "brand": "莉莉丝",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fGSXLcUAcv6zCfUvH9Km.png",
       "company_tags": [
         "unicorn"
       ],
@@ -4865,14 +5191,14 @@
       ],
       "posted_at": "2026-12-03T23:18:33.640000",
       "first_seen_at": "2026-12-04T19:27:02.881796",
-      "last_seen_at": "2026-12-21T19:21:05.535126"
+      "last_seen_at": "2026-12-22T19:19:36.813553"
     },
     {
       "id": 1192104,
       "title": "品牌运营实习生-2027届",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -4922,14 +5248,14 @@
       ],
       "posted_at": "2026-12-03T18:52:09.196000",
       "first_seen_at": "2026-12-04T19:29:21.535885",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1192630,
       "title": "海外广告运营实习生（J107765）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -4982,14 +5308,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:18:58.534803",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     },
     {
       "id": 1192442,
       "title": "Marketing Intern, Male Grooming",
       "company": "Philips",
       "brand": "Philips",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2NgskhVtlke3DE5nl8QkcD.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1xkxUH2iFrtq2hf2nQ4dYl3P.png",
       "company_tags": [
         "foreign"
       ],
@@ -5034,14 +5360,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:58:50.730534",
-      "last_seen_at": "2026-12-21T19:49:01.865795"
+      "last_seen_at": "2026-12-22T20:01:02.858407"
     },
     {
       "id": 1192157,
       "title": "Intern，Pub & Govt Affairs",
       "company": "BoehringerPRD",
       "brand": "BoehringerPRD",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Qw7Gr3ks1xs15IyS03BHvjL.gif",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2xVLjB23gQqk3JcylB14BztV.png",
       "company_tags": [
         "foreign"
       ],
@@ -5086,14 +5412,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:32:04.901951",
-      "last_seen_at": "2026-12-21T19:32:37.673896"
+      "last_seen_at": "2026-12-22T19:33:30.983460"
     },
     {
       "id": 1189936,
       "title": "营销策划【实习】(J73325)",
       "company": "贝壳",
       "brand": "贝壳",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oZJgc3AELa3WWAgi1pU7rf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1uM8ih2My309u6OSg2Ydl1b.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -5149,14 +5475,14 @@
       ],
       "posted_at": "2026-12-03T10:21:33",
       "first_seen_at": "2026-12-03T18:30:57.133160",
-      "last_seen_at": "2026-12-21T21:30:23.461290"
+      "last_seen_at": "2026-12-22T21:30:22.804393"
     },
     {
       "id": 1184099,
       "title": "市场实习生",
       "company": "波克",
       "brand": "波克",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3v1YPf4Gvm031dr9Tk33adNK.png",
       "company_tags": [
         "unicorn"
       ],
@@ -5207,7 +5533,7 @@
       ],
       "posted_at": "2026-12-03T03:28:05.855000",
       "first_seen_at": "2026-12-03T16:05:18.642981",
-      "last_seen_at": "2026-12-21T19:05:43.353113"
+      "last_seen_at": "2026-12-22T19:03:53.504423"
     },
     {
       "id": 1184791,
@@ -5270,14 +5596,14 @@
       ],
       "posted_at": "2026-12-03T02:16:23.463000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1187421,
       "title": "公关策划实习生（网易云音乐）",
       "company": "网易云音乐",
       "brand": "网易云音乐",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TEHcyPKRD22Ugkx21SrC2d.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -5326,7 +5652,7 @@
       ],
       "posted_at": "2026-12-03T01:10:54",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-21T19:11:07.831970"
+      "last_seen_at": "2026-12-22T20:48:58.991683"
     },
     {
       "id": 1190996,
@@ -5379,7 +5705,7 @@
       ],
       "posted_at": "2026-12-02T08:56:59",
       "first_seen_at": "2026-12-03T19:09:58.177071",
-      "last_seen_at": "2026-12-21T20:34:25.659849"
+      "last_seen_at": "2026-12-22T20:28:38.861506"
     },
     {
       "id": 1189501,
@@ -5442,7 +5768,7 @@
       ],
       "posted_at": "2026-12-02T06:33:44",
       "first_seen_at": "2026-12-03T18:15:58.232978",
-      "last_seen_at": "2026-12-21T20:17:56.793497"
+      "last_seen_at": "2026-12-22T20:13:34.666434"
     },
     {
       "id": 1183908,
@@ -5492,14 +5818,14 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:09",
       "first_seen_at": "2026-12-03T16:02:21.485276",
-      "last_seen_at": "2026-12-21T19:05:24.613317"
+      "last_seen_at": "2026-12-22T19:06:08.338509"
     },
     {
       "id": 1185673,
       "title": "ESG报告实习生-2027届",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -5552,14 +5878,14 @@
       ],
       "posted_at": "2026-12-01T18:41:29.416000",
       "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1186876,
       "title": "酒店营销实习生(MJ038050)",
       "company": "携程集团",
       "brand": "携程集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/IPwoj2bCWw73CUGPeJHfVf.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8CHl3z9hg44DhmfA1XuQPZ.png",
       "company_tags": [
         "internet",
         "listed"
@@ -5607,14 +5933,14 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:10:51.660865",
-      "last_seen_at": "2026-12-21T20:38:22.805490"
+      "last_seen_at": "2026-12-22T19:25:04.572377"
     },
     {
       "id": 1186603,
       "title": "商务支持实习生（KOL方向）",
       "company": "富途控股",
       "brand": "富途控股",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/79d3bdcc97481f1ce7c3ea978cdd56ee52bab2e91e421f0ac9d19cb338788025.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2tuusy3AJzA82zH1GZ3qso3D.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -5665,14 +5991,14 @@
       ],
       "posted_at": "2026-12-01T08:00:00",
       "first_seen_at": "2026-12-03T16:52:52.353478",
-      "last_seen_at": "2026-12-21T20:45:00.379112"
+      "last_seen_at": "2026-12-22T20:37:09.609134"
     },
     {
       "id": 1183949,
       "title": "广告实习生",
       "company": "深圳市玖治科技有限公司",
       "brand": "深圳市玖治科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4mdsrh2JS6mJEsHWj1S7UZK.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/OzBRJ8GH6l31jN3T4eFg3D.png",
       "company_tags": [
         "foreign"
       ],
@@ -5720,14 +6046,14 @@
       ],
       "posted_at": "2026-12-01T06:10:16",
       "first_seen_at": "2026-12-03T16:03:26.142931",
-      "last_seen_at": "2026-12-21T19:01:32.019655"
+      "last_seen_at": "2026-12-22T19:01:36.853131"
     },
     {
       "id": 1190499,
       "title": "量盈及衍生品业务实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -5779,61 +6105,7 @@
       ],
       "posted_at": "2026-12-01T02:53:15",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
-    },
-    {
-      "id": 1181491,
-      "title": "拜年纪项目宣发实习生",
-      "company": "哔哩哔哩",
-      "brand": "哔哩哔哩",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://jobs.bilibili.com/campus/positions/31557",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "推广/投放",
-      "category_l3": "信息流优化师",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "B站二次元生态",
-        "拜年纪的内容特色与用户氛围",
-        "标题、封面和视觉表达"
-      ],
-      "posted_at": "2026-11-30T18:01:53",
-      "first_seen_at": "2026-11-30T19:28:59.149768",
-      "last_seen_at": "2026-12-21T20:20:23.648980"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1183110,
@@ -5893,14 +6165,14 @@
       ],
       "posted_at": "2026-11-30T15:03:38",
       "first_seen_at": "2026-11-30T21:33:18.974697",
-      "last_seen_at": "2026-12-21T20:52:17.529123"
+      "last_seen_at": "2026-12-22T20:46:20.965492"
     },
     {
       "id": 1181660,
       "title": "实习生（职能-公共事务方向）",
       "company": "顺丰",
       "brand": "顺丰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [
         "listed"
       ],
@@ -5945,14 +6217,14 @@
       ],
       "posted_at": "2026-11-30T14:43:25",
       "first_seen_at": "2026-11-30T19:42:44.352352",
-      "last_seen_at": "2026-12-21T20:35:13.803792"
+      "last_seen_at": "2026-12-22T20:41:07.966387"
     },
     {
       "id": 1181615,
       "title": "企划营销专员（实习生）",
       "company": "美凯龙",
       "brand": "美凯龙",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4r47O61AhT7s16JqlEJRYQI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UlC9AKX0r91cG3Rr2LfAGf.png",
       "company_tags": [
         "listed"
       ],
@@ -6000,7 +6272,7 @@
       ],
       "posted_at": "2026-11-30T14:37:00",
       "first_seen_at": "2026-11-30T19:32:55.426251",
-      "last_seen_at": "2026-12-21T20:30:41.212088"
+      "last_seen_at": "2026-12-22T20:36:41.931115"
     },
     {
       "id": 1182683,
@@ -6056,7 +6328,7 @@
       ],
       "posted_at": "2026-11-30T11:44:13.843000",
       "first_seen_at": "2026-11-30T21:09:04.464784",
-      "last_seen_at": "2026-12-21T19:01:46.768129"
+      "last_seen_at": "2026-12-22T19:01:53.544275"
     },
     {
       "id": 1182234,
@@ -6108,14 +6380,14 @@
       ],
       "posted_at": "2026-11-30T10:56:58",
       "first_seen_at": "2026-11-30T20:31:18.984772",
-      "last_seen_at": "2026-12-21T19:05:18.683591"
+      "last_seen_at": "2026-12-22T19:05:26.485304"
     },
     {
       "id": 1180787,
       "title": "直播运营-北京校招",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -6170,7 +6442,7 @@
       "title": "行业研究实习生",
       "company": "商汤科技",
       "brand": "商汤科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YejAT1RjIjLWDU8g1pMHcx.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BdMVe1s4OJ02SOtvXLAEZD.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -6222,14 +6494,14 @@
       ],
       "posted_at": "2026-11-30T09:49:17.730000",
       "first_seen_at": "2026-11-30T21:19:27.259911",
-      "last_seen_at": "2026-12-21T19:29:31.321646"
+      "last_seen_at": "2026-12-22T19:27:33.211521"
     },
     {
       "id": 1181254,
       "title": "东南亚游戏营销",
       "company": "阿里巴巴",
       "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -6283,14 +6555,14 @@
       ],
       "posted_at": "2026-11-30T08:21:18",
       "first_seen_at": "2026-11-30T19:14:30.178241",
-      "last_seen_at": "2026-12-21T19:54:58.338691"
+      "last_seen_at": "2026-12-22T19:46:44.663165"
     },
     {
       "id": 1178926,
       "title": "太平人寿广西分公司办公室实习生",
       "company": "太平人寿广西分公司",
       "brand": "中国太平",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4C8VS62dW1kn1u8WBP35jb7I.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6339,14 +6611,14 @@
       ],
       "posted_at": "2026-11-27T16:55:08",
       "first_seen_at": "2026-11-27T22:01:03.688169",
-      "last_seen_at": "2026-12-21T20:17:38.973089"
+      "last_seen_at": "2026-12-22T20:32:23.051508"
     },
     {
       "id": 1183195,
       "title": "营销助理（实习生）",
       "company": "清华大学出版社有限公司",
       "brand": "清华大学出版社",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1XnbSd3ojGAA1deNDl3VDtst.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2X1yzosM1bV2xu8MsQAj9X.png",
       "company_tags": [
         "soe"
       ],
@@ -6400,7 +6672,7 @@
       ],
       "posted_at": "2026-11-27T15:16:41",
       "first_seen_at": "2026-11-30T21:39:02.817036",
-      "last_seen_at": "2026-12-21T19:19:38.607388"
+      "last_seen_at": "2026-12-22T19:19:49.519295"
     },
     {
       "id": 1178854,
@@ -6452,7 +6724,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:51.657801",
-      "last_seen_at": "2026-12-21T21:13:10.685922"
+      "last_seen_at": "2026-12-22T21:03:06.947251"
     },
     {
       "id": 1178852,
@@ -6504,7 +6776,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:50.664261",
-      "last_seen_at": "2026-12-21T21:11:16.369510"
+      "last_seen_at": "2026-12-22T21:03:31.499061"
     },
     {
       "id": 1178850,
@@ -6556,7 +6828,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:47.733195",
-      "last_seen_at": "2026-12-21T21:16:57.380203"
+      "last_seen_at": "2026-12-22T21:11:51.798309"
     },
     {
       "id": 1178848,
@@ -6608,7 +6880,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:47.505454",
-      "last_seen_at": "2026-12-21T21:06:40.519243"
+      "last_seen_at": "2026-12-22T21:00:24.862147"
     },
     {
       "id": 1178846,
@@ -6660,7 +6932,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:47.015272",
-      "last_seen_at": "2026-12-21T21:06:33.194982"
+      "last_seen_at": "2026-12-22T21:00:20.396944"
     },
     {
       "id": 1178839,
@@ -6712,14 +6984,14 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:38:46.772613",
-      "last_seen_at": "2026-12-21T19:18:59.509536"
+      "last_seen_at": "2026-12-22T19:17:09.499824"
     },
     {
       "id": 1176439,
       "title": "NIO蔚来-区域市场传播实习生（温州）",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -6778,14 +7050,14 @@
       ],
       "posted_at": "2026-11-27T06:35:36.429000",
       "first_seen_at": "2026-11-27T19:00:20.965831",
-      "last_seen_at": "2026-12-21T19:23:06.289709"
+      "last_seen_at": "2026-12-22T19:21:11.305789"
     },
     {
       "id": 1178963,
       "title": "实习生(J13059)",
       "company": "艾力斯",
       "brand": "艾力斯",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/37pJvxxtZ164zKyqt2gj4yS.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/ObxC11rjeMo3BksiS3o7Gws.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -6830,75 +7102,14 @@
       "skills": [],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T22:01:43.007249",
-      "last_seen_at": "2026-12-21T19:13:07.816764"
-    },
-    {
-      "id": 1177041,
-      "title": "增长产品经理实习生（J107661）",
-      "company": "百度",
-      "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://talent.baidu.com/jobs/detail/INTERN/d28b40d9-115b-4aad-b6c2-31cb1afa28b0",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "推广/投放",
-      "category_l3": "信息流优化师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学",
-        "金融学类",
-        "广告学",
-        "统计学",
-        "计算机类",
-        "市场营销"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，市场营销、广告学、经济学、金融、统计学、计算机等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel（函数、透视表等）",
-        "逻辑分析能力",
-        "ROI、CPA、LTV等核心投放指标"
-      ],
-      "posted_at": "2026-11-27T00:00:00",
-      "first_seen_at": "2026-11-27T19:04:03.869680",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
+      "last_seen_at": "2026-12-22T19:33:25.097598"
     },
     {
       "id": 1175967,
       "title": "市场传播实习生 – 内容与数字媒体方向",
       "company": "伊顿中国",
       "brand": "伊顿中国",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7UENs1WwlRbNdLcF2STgsc.png",
       "company_tags": [
         "foreign"
       ],
@@ -6942,7 +7153,7 @@
       ],
       "posted_at": "2026-11-26T16:23:36",
       "first_seen_at": "2026-11-26T21:48:55.041328",
-      "last_seen_at": "2026-12-21T19:45:52.218032"
+      "last_seen_at": "2026-12-22T19:43:06.219499"
     },
     {
       "id": 1176184,
@@ -6993,14 +7204,14 @@
       ],
       "posted_at": "2026-11-26T16:08:56",
       "first_seen_at": "2026-11-26T22:34:58.408499",
-      "last_seen_at": "2026-12-21T20:22:54.997031"
+      "last_seen_at": "2026-12-22T20:36:56.533916"
     },
     {
       "id": 1173978,
       "title": "直播运营-济南校招",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -7103,7 +7314,7 @@
       ],
       "posted_at": "2026-11-26T11:15:26",
       "first_seen_at": "2026-11-26T19:29:48.533476",
-      "last_seen_at": "2026-12-21T20:20:23.648980"
+      "last_seen_at": "2026-12-22T20:28:21.914421"
     },
     {
       "id": 1175864,
@@ -7165,14 +7376,14 @@
       ],
       "posted_at": "2026-11-26T07:01:15.666000",
       "first_seen_at": "2026-11-26T21:38:09.278944",
-      "last_seen_at": "2026-12-21T19:36:20.362140"
+      "last_seen_at": "2026-12-22T19:36:17.406980"
     },
     {
       "id": 1174295,
       "title": "千问办公-海外营销实习生（AI 硬件出海）",
       "company": "阿里巴巴",
       "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -7223,7 +7434,7 @@
       ],
       "posted_at": "2026-11-26T05:42:27",
       "first_seen_at": "2026-11-26T19:15:05.639524",
-      "last_seen_at": "2026-12-21T19:54:58.338691"
+      "last_seen_at": "2026-12-22T19:46:44.663165"
     },
     {
       "id": 1175575,
@@ -7280,63 +7491,7 @@
       ],
       "posted_at": "2026-11-26T02:50:22.438000",
       "first_seen_at": "2026-11-26T21:06:14.286911",
-      "last_seen_at": "2026-12-21T19:01:46.768129"
-    },
-    {
-      "id": 1174666,
-      "title": "Intern_Data Driven Pricing & Anlys定价与分析实习生",
-      "company": "梅赛德斯-奔驰",
-      "brand": "梅赛德斯-奔驰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lzjA82HyWam2s7MpZ1Uqy5h.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://career.mercedes-benz.com.cn/job-detail-new/223849/c",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "调研分析",
-      "category_l3": "商业数据分析",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "Major: Statistics, Computer Science, IT, or related fields.",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "-1",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "data analysis skills",
-        "Excel",
-        "Chinese",
-        "English"
-      ],
-      "posted_at": "2026-11-26T00:00:00",
-      "first_seen_at": "2026-11-26T19:39:47.269102",
-      "last_seen_at": "2026-12-21T20:29:11.364631"
+      "last_seen_at": "2026-12-22T19:01:53.544275"
     },
     {
       "id": 1172242,
@@ -7392,7 +7547,7 @@
       ],
       "posted_at": "2026-11-25T15:56:42",
       "first_seen_at": "2026-11-25T20:34:14.215624",
-      "last_seen_at": "2026-12-21T19:19:05.644623"
+      "last_seen_at": "2026-12-22T19:19:08.957721"
     },
     {
       "id": 1173239,
@@ -7441,7 +7596,7 @@
       "skills": [],
       "posted_at": "2026-11-25T13:49:30",
       "first_seen_at": "2026-11-25T22:21:23.710238",
-      "last_seen_at": "2026-12-21T22:04:23.298613"
+      "last_seen_at": "2026-12-22T22:04:42.505238"
     },
     {
       "id": 1172958,
@@ -7500,14 +7655,14 @@
       ],
       "posted_at": "2026-11-25T12:13:46",
       "first_seen_at": "2026-11-25T21:35:44.651554",
-      "last_seen_at": "2026-12-21T21:04:22.032698"
+      "last_seen_at": "2026-12-22T20:56:55.431627"
     },
     {
       "id": 1171395,
       "title": "实习生（职能-业务方向）",
       "company": "顺丰",
       "brand": "顺丰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [
         "listed"
       ],
@@ -7552,14 +7707,14 @@
       ],
       "posted_at": "2026-11-25T11:59:21",
       "first_seen_at": "2026-11-25T19:41:07.300298",
-      "last_seen_at": "2026-12-21T20:35:13.803792"
+      "last_seen_at": "2026-12-22T20:41:07.966387"
     },
     {
       "id": 1172145,
       "title": "【2027】项目助理—海口",
       "company": "中青博联整合营销顾问股份有限公司",
       "brand": "中青博联整合营销顾问",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -7611,14 +7766,14 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1169278,
       "title": "零售推广实习生",
       "company": "森马服饰",
       "brand": "森马服饰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/bkdTK1h2yKK1Jq4QA2EsSHJ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmA6D31EQ1w30qGNe2Js3gh.png",
       "company_tags": [
         "listed"
       ],
@@ -7656,14 +7811,14 @@
       ],
       "posted_at": "2026-11-24T16:41:10",
       "first_seen_at": "2026-11-24T21:39:40.507492",
-      "last_seen_at": "2026-12-21T20:29:05.283273"
+      "last_seen_at": "2026-12-22T20:25:40.238705"
     },
     {
       "id": 1169209,
       "title": "PR实习生｜品牌传播方向",
       "company": "灵动时刻",
       "brand": "灵动时刻",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/LBi7F3bQYQc1jiuCa42V3zm.png",
       "company_tags": [
         "unicorn"
       ],
@@ -7711,7 +7866,7 @@
       ],
       "posted_at": "2026-11-24T13:11:40.502000",
       "first_seen_at": "2026-11-24T21:36:01.640673",
-      "last_seen_at": "2026-12-21T19:33:34.307405"
+      "last_seen_at": "2026-12-22T19:31:41.079964"
     },
     {
       "id": 1169206,
@@ -7768,14 +7923,14 @@
       ],
       "posted_at": "2026-11-24T13:11:40.502000",
       "first_seen_at": "2026-11-24T21:35:55.749931",
-      "last_seen_at": "2026-12-21T19:33:28.519301"
+      "last_seen_at": "2026-12-22T19:31:33.086846"
     },
     {
       "id": 1190014,
       "title": "海外达人营销实习生",
       "company": "阶跃星辰",
       "brand": "阶跃星辰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/479zoJ3rLfGVYjKac38nslI.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vIH9J40qOzB3wcY0s2OrKEs.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -7823,14 +7978,14 @@
       ],
       "posted_at": "2026-11-24T09:19:32",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-21T20:05:00.617824"
+      "last_seen_at": "2026-12-22T20:01:25.491029"
     },
     {
       "id": 1169250,
       "title": "社媒运营实习生",
       "company": "荔枝集团",
       "brand": "荔枝集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3H0Zzv3jWrNTrPciTASg2.ico",
       "company_tags": [
         "internet",
         "listed"
@@ -7884,14 +8039,14 @@
       ],
       "posted_at": "2026-11-24T06:14:52.328000",
       "first_seen_at": "2026-11-24T21:38:34.675719",
-      "last_seen_at": "2026-12-21T19:27:07.603190"
+      "last_seen_at": "2026-12-22T19:25:06.626931"
     },
     {
       "id": 1167250,
       "title": "商业化内容运营实习生-【葡语】",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -7940,14 +8095,14 @@
       ],
       "posted_at": "2026-11-24T03:59:15",
       "first_seen_at": "2026-11-24T19:03:08.755326",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1167913,
       "title": "IMC & Social Intern",
       "company": "Philips",
       "brand": "Philips",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2NgskhVtlke3DE5nl8QkcD.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1xkxUH2iFrtq2hf2nQ4dYl3P.png",
       "company_tags": [
         "foreign"
       ],
@@ -7996,14 +8151,14 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:40:14.721721",
-      "last_seen_at": "2026-12-21T19:49:01.865795"
+      "last_seen_at": "2026-12-22T20:01:02.858407"
     },
     {
       "id": 1167368,
       "title": "AI Agent市场战略与增长研究实习生（J107555）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -8063,499 +8218,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:03:28.062974",
-      "last_seen_at": "2026-12-21T20:14:58.562681"
-    },
-    {
-      "id": 1163632,
-      "title": "新媒体市场实习生——TZ",
-      "company": "好未来（TAL Education Group）",
-      "brand": "好未来",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://job.tal.com/campus/kg8Meh/positions/27ecbb66-8d46-4d29-86ea-26ad10b43104",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "中文文字表达能力和文字功底",
-        "小红书图文制作经验",
-        "稿定设计/Canva等设计工具",
-        "平台风格、用户需求及常见内容形式",
-        "基本的视觉审美和排版能力",
-        "英文阅读和应用能力",
-        "信息检索和整理能力",
-        "常用AI工具",
-        "前沿AI生图工具ChatGPT"
-      ],
-      "posted_at": "2026-11-23T14:54:01",
-      "first_seen_at": "2026-11-23T19:03:19.690526",
-      "last_seen_at": "2026-12-11T22:24:28.372262"
-    },
-    {
-      "id": 1163631,
-      "title": "AIGC素材编导实习生（投放/达人向）",
-      "company": "好未来集团",
-      "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://job.tal.com/campus/kg8Meh/positions/e6d64cc1-4407-4dbd-bed3-12bffc078b52",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "推广/投放",
-      "category_l3": "信息流优化师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "广告学",
-        "广播电视编导"
-      ],
-      "graduation_requirement": "本科在读或应届，编导/广告/影视/新传等相关专业优先；",
-      "major_requirement": "本科在读或应届，编导/广告/影视/新传等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "抖音/快手信息流"
-      ],
-      "posted_at": "2026-11-23T14:46:01",
-      "first_seen_at": "2026-11-23T19:03:19.690526",
-      "last_seen_at": "2026-12-11T22:24:34.114942"
-    },
-    {
-      "id": 1163627,
-      "title": "渠道营销实习（达人运营方向）",
-      "company": "好未来集团",
-      "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://job.tal.com/campus/kg8Meh/positions/9430313d-cfcf-4323-bd5c-db341d1738de",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "活动策划执行",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "教育/科研"
-      ],
-      "majors": [
-        "市场营销"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，营销、新媒体相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T13:56:05",
-      "first_seen_at": "2026-11-23T19:03:19.690526",
-      "last_seen_at": "2026-12-11T22:25:22.577347"
-    },
-    {
-      "id": 1165815,
-      "title": "市场实习生",
-      "company": "新达盟",
-      "brand": "新达盟",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2j8hNx11DW0U4fnFrX1DMnPP.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/wandacm/164048#/job/b5599341-0170-4bb9-97c6-1e07afc502ed",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T13:55:56",
-      "first_seen_at": "2026-11-23T21:48:58.405697",
-      "last_seen_at": "2026-12-21T21:04:45.763256"
-    },
-    {
-      "id": 1165839,
-      "title": "人寿-浙江分公司-实习生(J90832)",
-      "company": "泰康保险集团股份有限公司",
-      "brand": "泰康",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
-      "company_tags": [],
-      "url": "https://jobtaikang.zhiye.com/intern/detail?jobAdId=0201b148-49fc-4262-bedb-fb22351ac0b5",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "活动策划执行",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "保险学",
-        "管理科学与工程类",
-        "市场营销"
-      ],
-      "graduation_requirement": "非应届毕业生",
-      "major_requirement": "非应届毕业生，保险、金融、经济、管理、市场营销等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": false,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "办公软件",
-        "数据处理与文档撰写能力"
-      ],
-      "posted_at": "2026-11-23T10:43:18",
-      "first_seen_at": "2026-11-23T21:50:32.625722",
-      "last_seen_at": "2026-12-21T21:00:49.969248"
-    },
-    {
-      "id": 1165676,
-      "title": "新媒体运营实习生-济南",
-      "company": "特斯拉",
-      "brand": "特斯拉",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/60b0a988-2f66-4ca6-923c-add2281da03a",
-      "status": "open",
-      "cities": [
-        "济南"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "公关",
-      "category_l3": "品牌公关",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上在校大学生，专业不限，有很好的英文能力，海外留学背景优先。",
-      "major_requirement": "专业不限",
-      "major_status": "unrestricted",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文能力",
-        "文案策划",
-        "视频拍摄",
-        "剪短视频"
-      ],
-      "posted_at": "2026-11-23T10:26:07",
-      "first_seen_at": "2026-11-23T21:38:03.494477",
-      "last_seen_at": "2026-12-21T20:45:38.068142"
-    },
-    {
-      "id": 1165385,
-      "title": "210407-项目及重点事务管理团队-MKT经理-商务（实习生）-深圳",
-      "company": "中兴通讯",
-      "brand": "中兴通讯",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/recommendation-apply/zte/73988#/job/40be466b-fc0b-4332-99b7-8c18c9c2a3fb",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T09:23:45",
-      "first_seen_at": "2026-11-23T21:04:19.698424",
-      "last_seen_at": "2026-12-21T21:27:11.783086"
-    },
-    {
-      "id": 1165760,
-      "title": "【日常实习】媒介实习生",
-      "company": "正浩创新",
-      "brand": "正浩创新",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/QLGgT3f5iR61FUzw91gy7Uk.png",
-      "company_tags": [
-        "unicorn",
-        "foreign"
-      ],
-      "url": "https://ecoflow.jobs.feishu.cn/602892/position/7711253355154163987/detail",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "推广/投放",
-      "category_l3": "媒介投放",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "英语",
-        "广告学",
-        "传播学",
-        "统计学",
-        "市场营销"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "广告、市场营销、统计学、传播学、英语相关专业优先 。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel（透视表、基础函数）",
-        "数据可视化工具",
-        "基础文案撰写能力",
-        "主流社交媒体（如抖音、小红书、Meta、YouTube 等）的广告风格"
-      ],
-      "posted_at": "2026-11-23T06:43:53.570000",
-      "first_seen_at": "2026-11-23T21:45:44.279855",
-      "last_seen_at": "2026-12-21T19:27:25.525780"
-    },
-    {
-      "id": 1166411,
-      "title": "实习生(J11384)",
-      "company": "康希诺生物股份公司",
-      "brand": "康希诺生物",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Wyav322QSwt1MVFo2FOBo6.ico",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "listed"
-      ],
-      "url": "https://cansinotech.zhiye.com/zpdetail/271000837",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "活动策划执行",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": "本科大三、大四在读",
-      "major_requirement": "本科大三、大四在读，医药相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通及人际交往能力",
-        "Excel等数据分析工具",
-        "数字分析能力",
-        "实际解决问题的能力"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T23:13:42.115296",
-      "last_seen_at": "2026-12-21T19:39:37.189235"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     }
   ]
 }
