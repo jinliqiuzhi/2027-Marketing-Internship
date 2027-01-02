@@ -1,8 +1,8 @@
 # 2027 市场营销实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的市场营销方向的实习岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），兼顾 2026 届春招补录与 2027 届实习，共 **126** 个，每天自动更新。
+最近 30 天企业官网新发布的市场营销方向的实习岗位（含市场营销、品牌公关、推广投放与市场调研等岗位），兼顾 2026 届春招补录与 2027 届实习，共 **120** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>126</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/marketing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_marketing_internship">锦鲤求职 · 市场营销实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>120</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/marketing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_marketing_internship">锦鲤求职 · 市场营销实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/marketing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_marketing_internship">
@@ -30,12 +30,12 @@
 
 ## 目录
 
-- [市场营销](#市场营销)（54）
+- [市场营销](#市场营销)（52）
 - [推广/投放](#推广投放)（24）
-- [调研分析](#调研分析)（17）
-- [公关](#公关)（14）
-- [政府事务](#政府事务)（11）
-- [广告](#广告)（5）
+- [调研分析](#调研分析)（16）
+- [公关](#公关)（13）
+- [政府事务](#政府事务)（10）
+- [广告](#广告)（4）
 - [其他](#其他)（1）
 
 ## 市场营销
@@ -94,8 +94,6 @@
 | **万兴科技** | **[市场营销实习生](https://jinliqiuzhi.com/jobs/1199890.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 深圳 | 2026-12-08 | — |
 | **安克创新** | **[渠道营销实习生- Charging](https://jinliqiuzhi.com/jobs/1194245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 深圳 | 2026-12-07 | — |
 | **拜尔** | **[成熟产品团队实习生-北京](https://jinliqiuzhi.com/jobs/1192000.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 北京 | 2026-12-04 | — |
-| **Philips** | **[Marketing Intern, Male Grooming](https://jinliqiuzhi.com/jobs/1192442.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 上海 | 2026-12-04 | — |
-| **贝壳** | **[营销策划【实习】(J73325)](https://jinliqiuzhi.com/jobs/1189936.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B8%82%E5%9C%BA%E8%90%A5%E9%94%80)** | 北京 | 2026-12-03 | — |
 
 ## 推广/投放
 
@@ -146,7 +144,6 @@
 | **超聚变** | **[市场洞察助理](https://jinliqiuzhi.com/jobs/1205092.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | — | 2026-12-11 | — |
 | **东风汽车** | **[商企-海外市场研究实习生](https://jinliqiuzhi.com/jobs/1199232.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | — | 2026-12-09 | — |
 | **vivo** | **[助理消费者研究经理-日常实习](https://jinliqiuzhi.com/jobs/1194324.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | 东莞 | 2026-12-07 | — |
-| **波克** | **[市场实习生](https://jinliqiuzhi.com/jobs/1184099.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E8%B0%83%E7%A0%94%E5%88%86%E6%9E%90)** | 上海 | 2026-12-03 | — |
 
 ## 公关
 
@@ -165,7 +162,6 @@
 | **拜尔** | **[媒体传播实习生-北京](https://jinliqiuzhi.com/jobs/1203275.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%85%AC%E5%85%B3)** | 北京 | 2026-12-10 | — |
 | **雷曼光电** | **[实习生(J10695)](https://jinliqiuzhi.com/jobs/1197245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%85%AC%E5%85%B3)** | 惠州 | 2026-12-08 | — |
 | **Sanya Marriott Yalong Bay Resort & Spa** | **[市场传讯实习生](https://jinliqiuzhi.com/jobs/1196734.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%85%AC%E5%85%B3)** | 三亚 | 2026-12-07 | — |
-| **网易云音乐** | **[公关策划实习生（网易云音乐）](https://jinliqiuzhi.com/jobs/1187421.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%85%AC%E5%85%B3)** | 杭州 | 2026-12-03 | — |
 
 ## 政府事务
 
@@ -181,7 +177,6 @@
 | **爱芯元智** | **[GR实习生](https://jinliqiuzhi.com/jobs/1207150.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%94%BF%E5%BA%9C%E4%BA%8B%E5%8A%A1)** | 北京 | 2026-12-14 | — |
 | **阅文集团** | **[实习生-公共事务部实习生](https://jinliqiuzhi.com/jobs/1203510.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%94%BF%E5%BA%9C%E4%BA%8B%E5%8A%A1)** | 上海 | 2026-12-11 | — |
 | **自变量机器人** | **[政府事务实习生](https://jinliqiuzhi.com/jobs/1213920.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%94%BF%E5%BA%9C%E4%BA%8B%E5%8A%A1)** | 深圳 | 2026-12-11 | — |
-| **BoehringerPRD** | **[Intern，Pub & Govt Affairs](https://jinliqiuzhi.com/jobs/1192157.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E6%94%BF%E5%BA%9C%E4%BA%8B%E5%8A%A1)** | — | 2026-12-04 | — |
 
 ## 广告
 
@@ -191,7 +186,6 @@
 | **字节跳动** | **[增长创意实习生 - AI创新业务](https://jinliqiuzhi.com/jobs/1208818.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B9%BF%E5%91%8A)** | 北京 | 2026-12-15 | — |
 | **哔哩哔哩** | **[商业化-广告行业运营实习生（教育金融）](https://jinliqiuzhi.com/jobs/1206975.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B9%BF%E5%91%8A)** | 上海 | 2026-12-14 | — |
 | **途游游戏** | **[创意训练营（寒假实习）-北京](https://jinliqiuzhi.com/jobs/1203165.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B9%BF%E5%91%8A)** | 北京 | 2026-12-10 | — |
-| **莉莉丝** | **[【28届校招储备】全球创意策略实习生](https://jinliqiuzhi.com/jobs/1192085.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_marketing_internship&utm_content=%E5%B9%BF%E5%91%8A)** | 上海 | 2026-12-04 | — |
 
 ## 其他
 
